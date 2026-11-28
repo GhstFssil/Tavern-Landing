@@ -1,5 +1,5 @@
 # Handoff
-Last updated 2026-11-28 (Poly Runner door on `next`, not published). Overwrite each time; keep under 40 lines. Change record: HISTORY.md (don't read unless asked).
+Last updated 2026-11-28 (published v5: Poly Runner door). Overwrite each time; keep under 40 lines. Change record: HISTORY.md (don't read unless asked).
 
 ## Goal
 Landing page for the whole project ("the Unassuming Tavern") on theunassumingtavern.dev: pixel-art tavern floor, title sign, three buttons to Poly Runner, Bloodsoup Hell and Lifebrained on their own subdomains, all served by GitHub Pages (interim bridge before the home server, Master Controller plan item 7).
@@ -9,7 +9,7 @@ Landing page for the whole project ("the Unassuming Tavern") on theunassumingtav
 - 2026-11-23: merged `main` into `next` (Ricky's backlog items). Removed the torches (sprites, `buildTorches()`, torch CSS) and the sign's chains; checked at 390 and 1280px: no console errors, three doors, no sideways scroll. Published as v4.
 
 ## In progress
-- 2026-11-28: Poly Runner door wired on `next` (`subdomain: 'poly-runner'` -> https://poly-runner.theunassumingtavern.dev/, the Downloads page built in the poly-runner repo's `site/`). Checked at 390 and 1280px: no console errors, three doors, link rules. Publish (v5) when Ricky says so, after the subdomain is live.
+- 2026-11-28: Poly Runner door wired on `next` (`subdomain: 'poly-runner'` -> https://poly-runner.theunassumingtavern.dev/, the Downloads page built in the poly-runner repo's `site/`). Checked at 390 and 1280px: no console errors, three doors, link rules. Published as v5 (2026-11-28).
 
 ## Decisions
 - `config.js` holds the domain and subdomains (Poly Runner: `poly-runner`, Ricky 2026-11-28; no GitHub Page fallback set). Never guess an address.
