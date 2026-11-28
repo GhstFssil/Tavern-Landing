@@ -19,7 +19,7 @@ window.TAVERN_CONFIG = {
     {
       id: 'poly-runner',
       label: 'Poly Runner',
-      subdomain: '',   // the part before the domain. Example: 'run'  ->  https://run.example.com/
+      subdomain: 'poly-runner',   // the part before the domain. Example: 'run'  ->  https://run.example.com/
       githubPage: '',  // Example: 'https://<your-github-name>.github.io/<repo-name>/'
     },
     {

@@ -13,3 +13,4 @@ Add a line with `echo '- ...' >> HISTORY.md`.
 - 2026-11-22 09:45 | v3 | Published: config.js now has domain theunassumingtavern.dev and subdomains bsh-companion and lifebrained (Poly Runner still blank, shows Coming soon); APP_VERSION 2 -> 3; pushed next to main
 - 2026-11-23 17:58 | next | Removed the torches (sprites, buildTorches(), torch CSS) and the chains above the sign, per Ricky's backlog; docs and handoff updated
 - 2026-11-23 18:00 | v4 | Published: torches and sign chains removed (APP_VERSION 3 -> 4); pushed next to main
+- 2026-11-28 14:30 | next | Poly Runner door: config.js subdomain poly-runner (https://poly-runner.theunassumingtavern.dev/)
