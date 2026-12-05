@@ -18,3 +18,4 @@ Add a line with `echo '- ...' >> HISTORY.md`.
 - 2026-12-04 19:56 | main (docs) | Docs consistency pass (Ricky approved): CLAUDE.md Shipping aligned across repos (release-only bumps, one docs-only list, no tags, end-of-session docs push, cloud-session branches, HISTORY format, read HANDOFF first); stale/Netlify wording fixed in README/ARCHITECTURE/HANDOFF
 - 2026-12-04 21:09 | main (docs) | Shared-branch rule (Ricky): every session first merges main and next (Poly: and every Nightly-*) into its working branch; sweeps take main and each other, never next; docs-only pushes start from main
 - 2026-12-05 12:10 | main (docs) | Added DOCS-SCORECARD.md, the running scorecard the nightly docs benchmark keeps for all four projects (Ricky asked)
+- 2026-12-05 12:16 | main (docs) | Added SWEEPS.md and SWEEP-DOCS.md so the docs benchmark works like the Poly Runner and BSH sweeps, with a short prompt pointing at them (Ricky asked)
