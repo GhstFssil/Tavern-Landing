@@ -8,7 +8,7 @@ Landing page for the whole project ("the Unassuming Tavern") on theunassumingtav
 - 2026-11-21/22: page built and published as v1-v3; DNS and Pages custom domains live for the landing, Lifebrained and BSH-Companion (see HISTORY.md).
 - 2026-11-23: torches and sign chains removed; published as v4.
 - 2026-11-28: Poly Runner door (`subdomain: 'poly-runner'` -> https://poly-runner.theunassumingtavern.dev/, the Downloads page); published as v5.
-- 2026-12-04: docs consistency pass across all four repos (plan step 2): Netlify references gone, one Shipping wording in every CLAUDE.md (Ricky approved), README/ARCHITECTURE match `config.js`.
+- 2026-12-04: docs consistency pass across all four repos (plan step 2): Netlify references gone, one Shipping wording in every CLAUDE.md (Ricky approved), README/ARCHITECTURE match `config.js`. Then a shared-branch rule in every CLAUDE.md (start work by merging `main`, `next` and, in Poly, `Nightly-*`; sweeps never take `next`).
 
 ## In progress
 - Nothing.
@@ -24,7 +24,7 @@ Landing page for the whole project ("the Unassuming Tavern") on theunassumingtav
 3. Future Projects in BACKLOG.md to move into the Master Controller plan.
 
 ## Gotchas
-- `CNAME` was committed by GitHub's settings screen; merge `main` into `next` before new work.
+- Start work by merging the shared branches (CLAUDE.md, Shipping); a docs-only push to `main` starts from `main` alone.
 - Tag pushes from the Claude session get 403; the release workflow makes tags.
 - Floor is 192x192 and scales in whole-number steps; on tall phones only a slice shows (by design).
 - Locked buttons use `aria-disabled`, not `disabled`, so they stay tappable and show the toast.

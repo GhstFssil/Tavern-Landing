@@ -16,3 +16,4 @@ Add a line with `echo '- ...' >> HISTORY.md`.
 - 2026-11-28 14:30 | next | Poly Runner door: config.js subdomain poly-runner (https://poly-runner.theunassumingtavern.dev/)
 - 2026-11-28 13:37 | v5 | Published v5: Poly Runner door live (poly-runner.theunassumingtavern.dev)
 - 2026-12-04 19:56 | main (docs) | Docs consistency pass (Ricky approved): CLAUDE.md Shipping aligned across repos (release-only bumps, one docs-only list, no tags, end-of-session docs push, cloud-session branches, HISTORY format, read HANDOFF first); stale/Netlify wording fixed in README/ARCHITECTURE/HANDOFF
+- 2026-12-04 21:09 | main (docs) | Shared-branch rule (Ricky): every session first merges main and next (Poly: and every Nightly-*) into its working branch; sweeps take main and each other, never next; docs-only pushes start from main
