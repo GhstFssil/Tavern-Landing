@@ -11,7 +11,7 @@ Landing page for the whole project ("the Unassuming Tavern") on theunassumingtav
 - 2026-12-04: docs consistency pass across all four repos (plan step 2): Netlify references gone, one Shipping wording in every CLAUDE.md (Ricky approved), README/ARCHITECTURE match `config.js`. Then a shared-branch rule in every CLAUDE.md (start work by merging `main`, `next` and, in Poly, `Nightly-*`; sweeps never take `next`).
 
 ## In progress
-- Nightly docs benchmark (Ricky creates the scheduled task): it writes only `DOCS-SCORECARD.md` here, docs-only to `main`, then merges `main` into `next`.
+- Nightly docs benchmark (Ricky creates the scheduled task; prompt in SWEEPS.md, The scheduled tasks): rules in SWEEPS.md and SWEEP-DOCS.md; it writes only `DOCS-SCORECARD.md` here, docs-only to `main`, then merges `main` into `next`.
 
 ## Decisions
 - `config.js` holds the domain and subdomains (Poly Runner: `poly-runner`, no GitHub Page fallback). Never guess an address.
