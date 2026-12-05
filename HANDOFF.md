@@ -1,5 +1,5 @@
 # Handoff
-Last updated 2026-12-04 (docs consistency pass). Overwrite each time; keep under 40 lines. Change record: HISTORY.md (don't read unless asked).
+Last updated 2026-12-05 (docs scorecard file). Overwrite each time; keep under 40 lines. Change record: HISTORY.md (don't read unless asked).
 
 ## Goal
 Landing page for the whole project ("the Unassuming Tavern") on theunassumingtavern.dev: pixel-art tavern floor, title sign, three buttons to Poly Runner, Bloodsoup Hell and Lifebrained on their own subdomains, all served by GitHub Pages (interim bridge before the home server, Master Controller plan item 7).
@@ -11,7 +11,7 @@ Landing page for the whole project ("the Unassuming Tavern") on theunassumingtav
 - 2026-12-04: docs consistency pass across all four repos (plan step 2): Netlify references gone, one Shipping wording in every CLAUDE.md (Ricky approved), README/ARCHITECTURE match `config.js`. Then a shared-branch rule in every CLAUDE.md (start work by merging `main`, `next` and, in Poly, `Nightly-*`; sweeps never take `next`).
 
 ## In progress
-- Nothing.
+- Nightly docs benchmark (Ricky creates the scheduled task): it writes only `DOCS-SCORECARD.md` here, docs-only to `main`, then merges `main` into `next`.
 
 ## Decisions
 - `config.js` holds the domain and subdomains (Poly Runner: `poly-runner`, no GitHub Page fallback). Never guess an address.
