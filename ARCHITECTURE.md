@@ -28,4 +28,5 @@ Open `index.html` through any static server (`python3 -m http.server`). No test 
 - `ARCHITECTURE.md`: this file.
 - `HANDOFF.md`: current state; overwritten each time.
 - `BACKLOG.md`: open bugs and ideas.
+- `DOCS-SCORECARD.md`: the nightly docs benchmark's running scorecard for all four projects (a row per night, plus the latest night's detail); written only by that scheduled task, which otherwise changes nothing in any repo.
 - `HISTORY.md`: append-only record of every change since 2026-11-21; not read unless Ricky asks.
